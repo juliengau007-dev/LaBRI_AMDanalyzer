@@ -1,4 +1,4 @@
-# Oeil Analyzer
+# AMD Analyzer
 
 Application de bureau (PySide6) d'aide à l'analyse ophtalmique. L'utilisateur charge
 un fond d'œil (CFP) et/ou un dossier de coupes OCT, lance l'analyse, puis l'interface
