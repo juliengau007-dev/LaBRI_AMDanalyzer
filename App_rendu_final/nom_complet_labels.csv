@@ -1,0 +1,12 @@
+label,nom complet
+DSINT,Drusen séreux intermédiaire (label CFP: “DSINT”)
+DSD,Grand drusen séreux distinct (label CFP: “DSD”)
+DSIND,Grand drusen séreux indistinct (label CFP: “DSIND”)
+DRET,Drusen réticulé (label CFP: “DRET”)
+SURFD,Surface des drusen séreux (label CFP: “SURFD”)
+HYPER,Hyperpigmentation (label CFP: “HYPER”)
+HYPO,Hypopigmentation (label CFP: “HYPO”)
+DCLA,Drusen séreux (label OCT: “DCLA”)
+DPOIN,Drusen réticulé (label OCT: “DPOIN”)
+STADE_ATRO,Atrophie géographique (label OCT+CFP: “STADE_ATRO”)
+STADE_NEO,Dégénérescence néo-vasculaire (label OCT+CFP: “STADE_NEO”)

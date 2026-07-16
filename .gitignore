@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Sorties de l'application
+results.csv
+patches.json
+analyse_export/
+
+# OS
+.DS_Store
+Thumbs.db
